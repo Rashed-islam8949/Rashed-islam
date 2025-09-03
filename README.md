@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Rashedul Islam.</h1>
+<h1 align="center">Hi 👋, I'm Rashed Islam.</h1>
 <h3 align="center">Building Intrlligent Systems with Data Science & Machine Learning to Solve Real-World Problems.</h3>
 
 - 🔭 I’m currently working on **Data cleaning, visualization and feature engineering projects**
